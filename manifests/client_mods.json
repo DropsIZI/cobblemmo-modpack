@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T02:47:58Z",
+  "updated_at": "2026-12-20T02:51:40Z",
   "mods": [
     {
       "id": "cobblemmo-client",
@@ -8,8 +8,8 @@
       "sha256": "c04298abcf0821be4700291349376c2b5aaf755c16e4bfc89fb07e8bb5fcbeb4",
       "size": 66642085,
       "source": "client",
-      "version": "0810430",
-      "updated_at": "2026-12-19T16:57:33Z"
+      "version": "92dafed",
+      "updated_at": "2026-12-20T02:51:40Z"
     },
     {
       "id": "cobblemmo-ruleta-client",
