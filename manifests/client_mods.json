@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-22T07:16:48Z",
+  "updated_at": "2026-12-22T09:57:35Z",
   "mods": [
     {
       "id": "cobblemmo-client",
       "path": "mods/cobblemmo-client-1.0.0.jar",
       "url": "https://github.com/DropsIZI/cobblemmo-modpack/releases/download/client-latest/cobblemmo-client-1.0.0.jar",
-      "sha256": "bf5ca7546c506b659069039b33d584530ff52b1aadfb74b6d81432a821b86bed",
-      "size": 66745296,
+      "sha256": "7d4f80d7296933e949409be1d58f2ffa81c97daace9ef3300232bac66214d4be",
+      "size": 66745318,
       "source": "client",
-      "version": "c85a24f",
-      "updated_at": "2026-12-22T07:16:48Z"
+      "version": "39b7893",
+      "updated_at": "2026-12-22T09:57:35Z"
     },
     {
       "id": "cobblemmo-ruleta-client",
