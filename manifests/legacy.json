@@ -746,8 +746,8 @@
     {
       "path": "options.txt",
       "url": "https://raw.githubusercontent.com/DropsIZI/cobblemmo-modpack/main/configs/options.txt",
-      "sha256": "467cd8427e52aed0a3013b340b7d1d6018c90bb39ad0bae7ee822b59c0a49982",
-      "size": 14705,
+      "sha256": "dc7dcb47d5811b5e75538f01e66d9660faa42e010d910ff1fcfd4b9907dcc30e",
+      "size": 14354,
       "source": "config"
     }
   ]
